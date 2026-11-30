@@ -10,5 +10,5 @@ self.addEventListener('activate', event => {
   })());
 });
 self.addEventListener('message', event => {
-  if (event.data === 'pwc-release' && event.ports[0]) event.ports[0].postMessage('11');
+  if (event.data === 'pwc-release' && event.ports[0]) event.ports[0].postMessage('16');
 });
